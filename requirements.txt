@@ -1,0 +1,5 @@
+playwright
+streamlit
+pytest
+beautifulsoup4
+openai
